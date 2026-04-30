@@ -1,0 +1,197 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\home\\Documents\\GitHub\\Zaidimas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B226AD54-342C-41E4-801E-BD646D7D41E2}|zaidimas.vcxproj|C:\\Users\\home\\Documents\\GitHub\\Zaidimas\\GameObject.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B226AD54-342C-41E4-801E-BD646D7D41E2}|zaidimas.vcxproj|solutionrelative:GameObject.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B226AD54-342C-41E4-801E-BD646D7D41E2}|zaidimas.vcxproj|C:\\Users\\home\\Documents\\GitHub\\Zaidimas\\src\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B226AD54-342C-41E4-801E-BD646D7D41E2}|zaidimas.vcxproj|solutionrelative:src\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B226AD54-342C-41E4-801E-BD646D7D41E2}|zaidimas.vcxproj|C:\\Users\\home\\Documents\\GitHub\\Zaidimas\\src\\utils.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B226AD54-342C-41E4-801E-BD646D7D41E2}|zaidimas.vcxproj|solutionrelative:src\\utils.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B226AD54-342C-41E4-801E-BD646D7D41E2}|zaidimas.vcxproj|C:\\Users\\home\\Documents\\GitHub\\Zaidimas\\src\\utils.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B226AD54-342C-41E4-801E-BD646D7D41E2}|zaidimas.vcxproj|solutionrelative:src\\utils.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B226AD54-342C-41E4-801E-BD646D7D41E2}|zaidimas.vcxproj|C:\\Users\\home\\Documents\\GitHub\\Zaidimas\\src\\objects.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B226AD54-342C-41E4-801E-BD646D7D41E2}|zaidimas.vcxproj|solutionrelative:src\\objects.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B226AD54-342C-41E4-801E-BD646D7D41E2}|zaidimas.vcxproj|C:\\Users\\home\\Documents\\GitHub\\Zaidimas\\src\\defines.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B226AD54-342C-41E4-801E-BD646D7D41E2}|zaidimas.vcxproj|solutionrelative:src\\defines.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\home\\Desktop\\Miestelis\\zaidimas\\src\\GameObject.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\home\\Desktop\\Miestelis\\zaidimas\\src\\Player.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\home\\Desktop\\Miestelis\\zaidimas\\src\\Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\home\\Desktop\\Miestelis\\zaidimas\\src\\Enemy.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\home\\Desktop\\Miestelis\\zaidimas\\src\\Enemy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "utils.cpp",
+              "DocumentMoniker": "C:\\Users\\home\\Documents\\GitHub\\Zaidimas\\src\\utils.cpp",
+              "RelativeDocumentMoniker": "src\\utils.cpp",
+              "ToolTip": "C:\\Users\\home\\Documents\\GitHub\\Zaidimas\\src\\utils.cpp",
+              "RelativeToolTip": "src\\utils.cpp",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAwFgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-27T18:10:54.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "utils.h",
+              "DocumentMoniker": "C:\\Users\\home\\Documents\\GitHub\\Zaidimas\\src\\utils.h",
+              "RelativeDocumentMoniker": "src\\utils.h",
+              "ToolTip": "C:\\Users\\home\\Documents\\GitHub\\Zaidimas\\src\\utils.h",
+              "RelativeToolTip": "src\\utils.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-27T18:10:50.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "objects.h",
+              "DocumentMoniker": "C:\\Users\\home\\Documents\\GitHub\\Zaidimas\\src\\objects.h",
+              "RelativeDocumentMoniker": "src\\objects.h",
+              "ToolTip": "C:\\Users\\home\\Documents\\GitHub\\Zaidimas\\src\\objects.h",
+              "RelativeToolTip": "src\\objects.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI0AAADrAQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-27T18:10:37.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "defines.h",
+              "DocumentMoniker": "C:\\Users\\home\\Documents\\GitHub\\Zaidimas\\src\\defines.h",
+              "RelativeDocumentMoniker": "src\\defines.h",
+              "ToolTip": "C:\\Users\\home\\Documents\\GitHub\\Zaidimas\\src\\defines.h",
+              "RelativeToolTip": "src\\defines.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-27T18:07:21.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GameObject.h",
+              "DocumentMoniker": "C:\\Users\\home\\Desktop\\Miestelis\\zaidimas\\src\\GameObject.h",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\Miestelis\\zaidimas\\src\\GameObject.h",
+              "ToolTip": "C:\\Users\\home\\Desktop\\Miestelis\\zaidimas\\src\\GameObject.h",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\Miestelis\\zaidimas\\src\\GameObject.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-27T17:12:21.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Player.h",
+              "DocumentMoniker": "C:\\Users\\home\\Desktop\\Miestelis\\zaidimas\\src\\Player.h",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\Miestelis\\zaidimas\\src\\Player.h",
+              "ToolTip": "C:\\Users\\home\\Desktop\\Miestelis\\zaidimas\\src\\Player.h",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\Miestelis\\zaidimas\\src\\Player.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-27T17:11:56.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Player.cpp",
+              "DocumentMoniker": "C:\\Users\\home\\Desktop\\Miestelis\\zaidimas\\src\\Player.cpp",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\Miestelis\\zaidimas\\src\\Player.cpp",
+              "ToolTip": "C:\\Users\\home\\Desktop\\Miestelis\\zaidimas\\src\\Player.cpp",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\Miestelis\\zaidimas\\src\\Player.cpp",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwEIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-27T17:11:45.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Enemy.h",
+              "DocumentMoniker": "C:\\Users\\home\\Desktop\\Miestelis\\zaidimas\\src\\Enemy.h",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\Miestelis\\zaidimas\\src\\Enemy.h",
+              "ToolTip": "C:\\Users\\home\\Desktop\\Miestelis\\zaidimas\\src\\Enemy.h",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\Miestelis\\zaidimas\\src\\Enemy.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-27T17:11:35.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Enemy.cpp",
+              "DocumentMoniker": "C:\\Users\\home\\Desktop\\Miestelis\\zaidimas\\src\\Enemy.cpp",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\Miestelis\\zaidimas\\src\\Enemy.cpp",
+              "ToolTip": "C:\\Users\\home\\Desktop\\Miestelis\\zaidimas\\src\\Enemy.cpp",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\Miestelis\\zaidimas\\src\\Enemy.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-27T17:11:22.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameObject.h",
+              "DocumentMoniker": "C:\\Users\\home\\Documents\\GitHub\\Zaidimas\\GameObject.h",
+              "RelativeDocumentMoniker": "GameObject.h",
+              "ToolTip": "C:\\Users\\home\\Documents\\GitHub\\Zaidimas\\GameObject.h",
+              "RelativeToolTip": "GameObject.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-27T17:07:52.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\home\\Documents\\GitHub\\Zaidimas\\src\\main.cpp",
+              "RelativeDocumentMoniker": "src\\main.cpp",
+              "ToolTip": "C:\\Users\\home\\Documents\\GitHub\\Zaidimas\\src\\main.cpp",
+              "RelativeToolTip": "src\\main.cpp",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAwEoAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-27T17:02:01.825Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
